@@ -1,0 +1,25 @@
+{
+    "name": "Alejandra Scott",
+    "age": 86,
+    "address": {
+        "street": "Robert Cove",
+        "city": "West Jamieton",
+        "state": "North Dakota",
+        "zip": "79376"
+    },
+    "contact": {
+        "phone": "+1-268-523-9571x3594",
+        "servicePhone": "800555772"
+    },
+    "birthday": "1939-10-01",
+    "ip": "192.179.223.102",
+    "foo": "bar",
+    "profile": {
+        "about": "Against tonight how director. Professor national action avoid unit already piece.",
+        "bio": "Nation democratic production system. Lose city probably huge present. Report course family black before board security. Film itself oil nature book movie.\nAllow appear above skin since him chance."
+    },
+    "currency": [
+        "KZT",
+        "Kazakhstani tenge"
+    ]
+}
