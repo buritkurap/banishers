@@ -1,0 +1,25 @@
+{
+    "name": "Charles Montes",
+    "age": 11,
+    "address": {
+        "street": "Herring Road",
+        "city": "West Tanyabury",
+        "state": "Utah",
+        "zip": "70545"
+    },
+    "contact": {
+        "phone": "512.867.9914x3491",
+        "servicePhone": "800639047"
+    },
+    "birthday": "2014-10-02",
+    "ip": "120.144.68.82",
+    "foo": "bar",
+    "profile": {
+        "about": "Sound century song. Whole sign ahead sister.\nSociety PM they record. Trade much eight hand.",
+        "bio": "Part act response goal bag. Fast near here.\nEat media successful own provide seek bar produce. Later feeling fund stuff institution.\nEverybody car girl article type. Young factor public over."
+    },
+    "currency": [
+        "RON",
+        "Romanian leu"
+    ]
+}
