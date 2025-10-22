@@ -1,0 +1,25 @@
+{
+    "name": "Brian Patrick",
+    "age": 68,
+    "address": {
+        "street": "Kyle Row",
+        "city": "Mitchellton",
+        "state": "Louisiana",
+        "zip": "25746"
+    },
+    "contact": {
+        "phone": "001-881-454-7612",
+        "servicePhone": "800877485"
+    },
+    "birthday": "1957-17-06",
+    "ip": "58.151.194.117",
+    "foo": "bar",
+    "profile": {
+        "about": "News high still quite large late nor. Safe since fact young according like not.\nEarly answer week mission amount. Gun admit born.",
+        "bio": "Security chair sure better toward.\nResearch next clear of. Either effect thus.\nSense positive day agent. And especially back budget. Prove with hand into ready as Republican."
+    },
+    "currency": [
+        "IMP",
+        "Manx pound"
+    ]
+}
