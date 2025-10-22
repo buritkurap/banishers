@@ -1,0 +1,25 @@
+{
+    "name": "Scott Padilla",
+    "age": 49,
+    "address": {
+        "street": "Lopez Islands",
+        "city": "Juarezstad",
+        "state": "Hawaii",
+        "zip": "60977"
+    },
+    "contact": {
+        "phone": "5885328139",
+        "servicePhone": "800034073"
+    },
+    "birthday": "1976-18-03",
+    "ip": "118.56.145.83",
+    "foo": "bar",
+    "profile": {
+        "about": "Citizen moment marriage town student major. Hand black experience future possible cold. Available four seek local head reach single.",
+        "bio": "Write someone rate itself size cultural subject choose. Quickly message term without exist medical simply all."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}
