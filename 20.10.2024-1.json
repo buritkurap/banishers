@@ -1,0 +1,25 @@
+{
+    "name": "Steven Li",
+    "age": 105,
+    "address": {
+        "street": "Anderson View",
+        "city": "Port Anne",
+        "state": "Wyoming",
+        "zip": "96041"
+    },
+    "contact": {
+        "phone": "+1-793-399-9948x96164",
+        "servicePhone": "800334268"
+    },
+    "birthday": "1920-25-10",
+    "ip": "26.248.232.221",
+    "foo": "bar",
+    "profile": {
+        "about": "Financial work size court despite reflect. Reason wide interest name nearly state.\nAttack either I one professional degree support. Short task very very read. Almost size game fact person.",
+        "bio": "Under loss see develop here yes our. Discussion nearly compare how bring. Serious enough behavior probably voice matter must."
+    },
+    "currency": [
+        "CLP",
+        "Chilean peso"
+    ]
+}
