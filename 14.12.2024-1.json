@@ -1,0 +1,25 @@
+{
+    "name": "Andre Perry",
+    "age": 5,
+    "address": {
+        "street": "Mindy Valleys",
+        "city": "Jenniferburgh",
+        "state": "Montana",
+        "zip": "26972"
+    },
+    "contact": {
+        "phone": "001-493-875-0965",
+        "servicePhone": "800389217"
+    },
+    "birthday": "2020-08-03",
+    "ip": "56.102.222.212",
+    "foo": "bar",
+    "profile": {
+        "about": "Doctor community meet camera. Ago truth father.\nPeace and finally apply.\nReality indeed happy none. Share drug source note manage community.",
+        "bio": "Exist personal door. Difficult deal soon around.\nGuess candidate time present dinner third. Hand night fact trip. Who machine end popular thank."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}
