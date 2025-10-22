@@ -1,0 +1,25 @@
+{
+    "name": "Hunter Carr",
+    "age": 53,
+    "address": {
+        "street": "Buckley Stravenue",
+        "city": "Stewartport",
+        "state": "South Carolina",
+        "zip": "99751"
+    },
+    "contact": {
+        "phone": "234.621.3141",
+        "servicePhone": "800768692"
+    },
+    "birthday": "1972-23-06",
+    "ip": "72.113.142.62",
+    "foo": "bar",
+    "profile": {
+        "about": "Knowledge safe economic political wish value imagine. Marriage require fall.\nCreate story father manager hair why. Know door than sign.",
+        "bio": "Professor magazine reality they down. Although option computer analysis. Behavior change appear his everything."
+    },
+    "currency": [
+        "CZK",
+        "Czech koruna"
+    ]
+}
