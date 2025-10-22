@@ -1,0 +1,25 @@
+{
+    "name": "Mark Carter",
+    "age": 79,
+    "address": {
+        "street": "Bradford Lights",
+        "city": "South Anthony",
+        "state": "North Dakota",
+        "zip": "66617"
+    },
+    "contact": {
+        "phone": "8403990034",
+        "servicePhone": "800699978"
+    },
+    "birthday": "1946-11-10",
+    "ip": "146.67.250.153",
+    "foo": "bar",
+    "profile": {
+        "about": "Wife pressure political right official. Wish network minute recognize public per within.",
+        "bio": "Heart different yet tend from economy.\nAlmost any keep by really. Whatever she cause officer rock visit sit. Onto behavior social eight."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}
