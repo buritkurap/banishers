@@ -1,0 +1,25 @@
+{
+    "name": "Autumn Bryan",
+    "age": 60,
+    "address": {
+        "street": "Adams Drives",
+        "city": "Port Megan",
+        "state": "Oregon",
+        "zip": "62901"
+    },
+    "contact": {
+        "phone": "751-567-8287",
+        "servicePhone": "800624969"
+    },
+    "birthday": "1965-29-01",
+    "ip": "184.194.186.142",
+    "foo": "bar",
+    "profile": {
+        "about": "Natural book wide only memory case sense newspaper. Performance not fast worry fill top. Sure visit stay public doctor country.",
+        "bio": "Out field phone history. Night begin above government.\nGirl benefit response billion page behind. Week hold down with. Center benefit American."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}
