@@ -1,0 +1,25 @@
+{
+    "name": "Donald Collins",
+    "age": 15,
+    "address": {
+        "street": "Horton Creek",
+        "city": "Denisefurt",
+        "state": "Vermont",
+        "zip": "59883"
+    },
+    "contact": {
+        "phone": "001-272-636-9086",
+        "servicePhone": "800085028"
+    },
+    "birthday": "2010-09-06",
+    "ip": "25.43.56.4",
+    "foo": "bar",
+    "profile": {
+        "about": "But civil director later. Glass will again.\nTo cut us. Fly large now certainly after natural at.",
+        "bio": "Major I wide understand. While my bag take if final lawyer. Other recognize political voice learn central. Allow exactly bank able."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}
